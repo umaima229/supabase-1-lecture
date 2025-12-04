@@ -1,0 +1,94 @@
+/* General Container Styles */
+.container {
+    max-width: 500px; /* Limiting the form width */
+    margin: 0 auto; /* Centering the form horizontally */
+    padding: 20px;
+}
+
+/* Form Styling */
+form {
+    background-color: #f8f9fa; /* Light background */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    padding: 30px;
+}
+
+/* Title Styling */
+h3 {
+    font-family: 'Arial', sans-serif;
+    color: #333; /* Dark gray color */
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+input.form-control {
+    border-radius: 8px; /* Rounded edges for input fields */
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.12); /* Subtle shadow inside input fields */
+    transition: border-color 0.3s ease; /* Smooth border color transition */
+}
+
+input.form-control:focus {
+    border-color: #0056b3; /* Blue border on focus */
+    box-shadow: 0 0 5px rgba(0, 86, 179, 0.5); /* Soft blue glow */
+}
+
+/* Password Strength Indicator */
+#passwordStrength {
+    margin-top: 10px;
+}
+
+#strengthBar {
+    width: 0%; /* Default strength is 0% */
+}
+
+.progress-bar.bg-success {
+    background-color: #28a745 !important;
+}
+
+.progress-bar.bg-warning {
+    background-color: #ffc107 !important;
+}
+
+.progress-bar.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+/* Confirm Password Field */
+#confirmPassword {
+    border-radius: 8px; /* Rounded edges */
+}
+
+/* Terms and Conditions Checkbox */
+.form-check-label {
+    font-size: 14px;
+}
+
+.form-check-input {
+    margin-top: 5px;
+}
+
+/* Submit Button */
+button.btn {
+    background-color: #007bff; /* Blue background */
+    color: #fff; /* White text */
+    border-radius: 8px; /* Rounded button edges */
+    padding: 12px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button.btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .container {
+        padding: 10px;
+        max-width: 100%;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
